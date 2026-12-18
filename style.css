@@ -231,6 +231,14 @@ img {
   overflow: hidden;
 }
 
+.unframed-image {
+  position: relative;
+  width: 100%;
+  height: clamp(460px, 58vh, 820px);
+  background: #000 url("assets/images/Unframed-album-cover.png") center 14% / cover no-repeat;
+  overflow: hidden;
+}
+
 .hero-credit {
   position: absolute;
   right: 10px;
